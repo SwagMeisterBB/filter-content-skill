@@ -1,3 +1,10 @@
+## Install
+
+```bash
+# Clone to your Claude Code skills directory
+git clone https://github.com/SwagMeisterBB/filter-content-skill.git ~/.claude/skills/filter-content
+```
+
 # /filter-content — Claude Code Skill
 
 A content triage skill for [Claude Code](https://docs.anthropic.com/en/docs/claude-code) that classifies articles, threads, videos, and guides into actionable categories — separating signal from noise.
@@ -19,13 +26,6 @@ Every distinct idea in the content gets one label:
 | **Already covered** | You already have this |
 
 The output is a formatted triage report with tables and prioritized next steps.
-
-## Install
-
-```bash
-# Clone to your Claude Code skills directory
-git clone https://github.com/SwagMeisterBB/filter-content-skill.git ~/.claude/skills/filter-content
-```
 
 ## Usage
 
